@@ -1,0 +1,42 @@
+[
+  [
+    "verl-project/verl",
+    "769b3e600203af5257caad7b7cdb4588b75e4e2e",
+    "2026-12-02T09:36:33Z"
+  ],
+  [
+    "NVIDIA-NeMo/RL",
+    "f24e44a7dcac984525e615a9381793804ddeb909",
+    "2026-12-02T10:30:53Z"
+  ],
+  [
+    "awslabs/optimizing-multitask-training-through-dynamic-pipelines",
+    "d8666ad4e112d0241cb7fc025ce9bea72c32b924",
+    "2023-12-08T10:34:44Z"
+  ],
+  [
+    "sail-sg/odc",
+    "13cfbd35c53824b34cef126ee15bce7167debd3e",
+    "2026-02-26T11:12:55Z"
+  ],
+  [
+    "EleutherAI/pythia",
+    "a19eecb807ec2c79a39ebf18108816e6ffffc1d5",
+    "2025-11-15T17:39:52Z"
+  ],
+  [
+    "pytorch/pytorch",
+    "0fabc3ba44823f257e70ce397d989c8de5e362c1",
+    "2025-10-09T01:09:57Z"
+  ],
+  [
+    "python/cpython",
+    "60403a5409ff2c3f3b07dd2ca91a7a3e096839c7",
+    "2024-10-07T05:02:14Z"
+  ],
+  [
+    "ModelTC/HBP",
+    "055f9855c0174b2cfd06a2dfbd45bba727cc3b39",
+    "git ls-remote HEAD, reviewed 2026-12-02"
+  ]
+]

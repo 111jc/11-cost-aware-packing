@@ -1,0 +1,13 @@
+.deps/
+.plotdeps/
+.venv/
+__pycache__/
+*.pyc
+proof/.lake/
+paper/.build/
+tmp/
+release/
+replays/*
+!replays/independent/
+replays/independent/tmp/
+replays/independent/paper/

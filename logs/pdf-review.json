@@ -1,0 +1,31 @@
+{
+  "date_asia_shanghai": "2026-12-03",
+  "renderer": "Poppler pdftoppm at 125 dpi",
+  "checks": [
+    "all pages visually inspected",
+    "two columns",
+    "author and Chinese glyphs",
+    "tables and axes",
+    "equation breaks",
+    "shared citations and numbering",
+    "key statistical values"
+  ],
+  "files": {
+    "en": {
+      "pdf_sha256": "95218384033a9b97cc3d1c2c4417367b838822904a2fd39e75143c67bf10d42a",
+      "pages_rendered_and_reviewed": 3,
+      "page_points": [
+        612,
+        792
+      ]
+    },
+    "zh": {
+      "pdf_sha256": "75fc5d1aaec7e6ab7b524464a04d9008de8b610e61c122bc9be02c7e070d4509",
+      "pages_rendered_and_reviewed": 3,
+      "page_points": [
+        612,
+        792
+      ]
+    }
+  }
+}

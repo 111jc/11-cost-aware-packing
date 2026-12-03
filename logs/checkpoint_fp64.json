@@ -1,0 +1,8 @@
+{
+  "seed": 101,
+  "valid_targets": 5531,
+  "nll": 2.853613189822965,
+  "archived_nll": 2.853613124448079,
+  "abs_error": 6.53748859491543e-08,
+  "sha256": "9c912cab5bc2b6d0de81b0b32b227bc7aea0c053b2ef582fa1bbfdb0c6b6d2e6"
+}

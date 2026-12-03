@@ -1,0 +1,122 @@
+{
+  "en": {
+    "pages": [
+      {
+        "page": 1,
+        "characters": 4543,
+        "width_pt": 612.0,
+        "height_pt": 792.0,
+        "text_bbox": [
+          49.0,
+          52.6,
+          563.0,
+          718.7
+        ],
+        "bitmap": "page-1.png"
+      },
+      {
+        "page": 2,
+        "characters": 5158,
+        "width_pt": 612.0,
+        "height_pt": 792.0,
+        "text_bbox": [
+          49.0,
+          52.8,
+          563.0,
+          718.7
+        ],
+        "bitmap": "page-2.png"
+      },
+      {
+        "page": 3,
+        "characters": 5033,
+        "width_pt": 612.0,
+        "height_pt": 792.0,
+        "text_bbox": [
+          49.0,
+          51.2,
+          563.0,
+          718.7
+        ],
+        "bitmap": "page-3.png"
+      }
+    ],
+    "fonts": [
+      "AKHCZK+CMMI10",
+      "BMQQDV+DejaVuSans",
+      "BZIVMZ+TeXGyreTermes-BoldItalic-Identity-H",
+      "CAFSZL+CMEX10",
+      "DDIEWW+CMSY7",
+      "FKPJSN+CMR7",
+      "IHAIZV+TeXGyreTermes-Regular-Identity-H",
+      "IXFAWU+TeXGyreTermes-Bold-Identity-H",
+      "JAGKKY+CMMI5",
+      "NOMARO+CMR9",
+      "PVTTLK+CMSY10",
+      "TQTHRL+TeXGyreTermes-Italic-Identity-H",
+      "VDVGTR+CMMI7",
+      "YEUUOC+CMR10"
+    ]
+  },
+  "zh": {
+    "pages": [
+      {
+        "page": 1,
+        "characters": 2425,
+        "width_pt": 612.0,
+        "height_pt": 792.0,
+        "text_bbox": [
+          49.0,
+          54.2,
+          570.2,
+          722.5
+        ],
+        "bitmap": "page-1.png"
+      },
+      {
+        "page": 2,
+        "characters": 2642,
+        "width_pt": 612.0,
+        "height_pt": 792.0,
+        "text_bbox": [
+          49.0,
+          52.2,
+          569.5,
+          718.7
+        ],
+        "bitmap": "page-2.png"
+      },
+      {
+        "page": 3,
+        "characters": 2701,
+        "width_pt": 612.0,
+        "height_pt": 792.0,
+        "text_bbox": [
+          49.0,
+          50.4,
+          569.5,
+          717.9
+        ],
+        "bitmap": "page-3.png"
+      }
+    ],
+    "fonts": [
+      "AKHCZK+KaiTi",
+      "BZIVMZ+TeXGyreTermes-Regular-Identity-H",
+      "CAFSZL+CMMI10",
+      "DDIEWW+CMMI7",
+      "DFIMHP+MicrosoftYaHei",
+      "FKPJSN+CMEX10",
+      "IHAIZV+SimSun",
+      "IXFAWU+SimHei",
+      "JAGKKY+CMR7",
+      "KPXLOM+CMMI5",
+      "NOMARO+CMSY10",
+      "PVTTLK+CMSY7",
+      "TQTHRL+TeXGyreTermes-Bold-Identity-H",
+      "UTACNV+CMR9",
+      "VDVGTR+CMR10",
+      "YEUUOC+TeXGyreTermes-Italic-Identity-H"
+    ]
+  }
+}

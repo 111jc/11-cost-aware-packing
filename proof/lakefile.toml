@@ -1,0 +1,10 @@
+name = "packing_certificate"
+version = "1.0.0"
+defaultTargets = ["Packing", "packingcheck"]
+
+[[lean_lib]]
+name = "Packing"
+
+[[lean_exe]]
+name = "packingcheck"
+root = "Main"

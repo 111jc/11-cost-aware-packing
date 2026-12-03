@@ -1,0 +1,254 @@
+[
+  {
+    "domain": "library",
+    "fold": "dev_train",
+    "path": "Doc/library/pprint.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/pprint.rst",
+    "sha256": "692d8e0f71bfbb33368fa42b873890e95da1db1af374670b56251d92cf722d81"
+  },
+  {
+    "domain": "library",
+    "fold": "dev_train",
+    "path": "Doc/library/string.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/string.rst",
+    "sha256": "ecb8a255ad4e0ddfc9daffc6ee61e0a50851914ddaace3af50c7e37f44e5bdff"
+  },
+  {
+    "domain": "library",
+    "fold": "dev_train",
+    "path": "Doc/library/enum.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/enum.rst",
+    "sha256": "ecd67b943a2728c589fab5934159a7da63be57fdb68d17df3fef1b59a6339945"
+  },
+  {
+    "domain": "library",
+    "fold": "dev_train",
+    "path": "Doc/library/pathlib.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/pathlib.rst",
+    "sha256": "c1d6793810ecd9a20d75030ce5489cd94151a1b71063b3052e4ae529351eda4c"
+  },
+  {
+    "domain": "library",
+    "fold": "dev_eval",
+    "path": "Doc/library/textwrap.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/textwrap.rst",
+    "sha256": "142a4f6f32eb18030b42583e996fa878b681ece03b049845173d847708d0407d"
+  },
+  {
+    "domain": "library",
+    "fold": "dev_eval",
+    "path": "Doc/library/heapq.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/heapq.rst",
+    "sha256": "c9d819c44d892c812f65b07ab9de1d13ec30dcdfc8af8423a754c2506d136e53"
+  },
+  {
+    "domain": "library",
+    "fold": "train",
+    "path": "Doc/library/collections.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/collections.rst",
+    "sha256": "cce0d2738e494bd96d046392e5524a63f615405c7768cbc1bd1700bc178a454b"
+  },
+  {
+    "domain": "library",
+    "fold": "train",
+    "path": "Doc/library/itertools.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/itertools.rst",
+    "sha256": "4daebb6755c23ae2a6791f508028836f2b5c2589287cc954c17dc498a9dc2eeb"
+  },
+  {
+    "domain": "library",
+    "fold": "train",
+    "path": "Doc/library/functools.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/functools.rst",
+    "sha256": "a3f0dffd4973d3c0902107dbb67ead54af934a1d43ba5552e590c69f233f817a"
+  },
+  {
+    "domain": "library",
+    "fold": "train",
+    "path": "Doc/library/statistics.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/statistics.rst",
+    "sha256": "97a7ce318597d6cb9a7f8bfc1f123cd70077249bef13e21e58e1334a72902bbb"
+  },
+  {
+    "domain": "library",
+    "fold": "train",
+    "path": "Doc/library/argparse.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/argparse.rst",
+    "sha256": "22eb1672835ccebdac1088f1a3ff6da60386a80ea2bf228586cec598bbca6f02"
+  },
+  {
+    "domain": "library",
+    "fold": "train",
+    "path": "Doc/library/decimal.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/decimal.rst",
+    "sha256": "5d119e89332fc7c096c5b9dbcee0965914504d9623904596d6409bd565fab7ca"
+  },
+  {
+    "domain": "library",
+    "fold": "train",
+    "path": "Doc/library/dataclasses.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/dataclasses.rst",
+    "sha256": "4939498e58fbf1d346e8d89a1d44d1264d818a9648eb2714e3762ec0e9a77c23"
+  },
+  {
+    "domain": "library",
+    "fold": "train",
+    "path": "Doc/library/copy.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/copy.rst",
+    "sha256": "935088f74e08fa47f652f9d803ab512ca5a961de655739eaa21919a6623ecfba"
+  },
+  {
+    "domain": "library",
+    "fold": "eval",
+    "path": "Doc/library/bisect.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/bisect.rst",
+    "sha256": "1fb2fa097a86e3bd92049f3e6b791a9bbf3bdf54a1098fcbb369d3e0e5c56a5c"
+  },
+  {
+    "domain": "library",
+    "fold": "eval",
+    "path": "Doc/library/operator.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/operator.rst",
+    "sha256": "22cdd91ab578514af76a9a20aebb1173c583285fa2147e1505ecb38cf7923324"
+  },
+  {
+    "domain": "library",
+    "fold": "eval",
+    "path": "Doc/library/fractions.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/fractions.rst",
+    "sha256": "a6e8b83e86e04f821549eb5ac9b1829dd88f8ba5528bd3e9345462e7724b2574"
+  },
+  {
+    "domain": "library",
+    "fold": "eval",
+    "path": "Doc/library/random.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/random.rst",
+    "sha256": "0e4555270dce6c17843880236a1a52dc59348bb5ea03633c41e479b50ce96ce1"
+  },
+  {
+    "domain": "howto",
+    "fold": "dev_train",
+    "path": "Doc/howto/argparse.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/howto/argparse.rst",
+    "sha256": "b961e5773d40f6643588c62a8cbb767faae24896ffb23e778123bc3a25e8d3a4"
+  },
+  {
+    "domain": "howto",
+    "fold": "dev_train",
+    "path": "Doc/howto/descriptor.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/howto/descriptor.rst",
+    "sha256": "d66320932ec074ff5772ecc4dc0489c036b3b43e274eecf5b6a3218e2402256a"
+  },
+  {
+    "domain": "howto",
+    "fold": "dev_train",
+    "path": "Doc/howto/sorting.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/howto/sorting.rst",
+    "sha256": "c0e38a56c301e6968f5630a01e27048f07ca1288ffec45d37e6335fd909d2e4d"
+  },
+  {
+    "domain": "howto",
+    "fold": "dev_train",
+    "path": "Doc/howto/functional.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/howto/functional.rst",
+    "sha256": "305cd09fcfb7da6b0b4a1ed4a66a9085eb7a6677a57a3ea0c9dfe3c896795115"
+  },
+  {
+    "domain": "howto",
+    "fold": "dev_eval",
+    "path": "Doc/howto/unicode.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/howto/unicode.rst",
+    "sha256": "c5cf5081618e2b06a519d2ede00fb52a53922c5a8d636c4be337810fed2bd17c"
+  },
+  {
+    "domain": "howto",
+    "fold": "dev_eval",
+    "path": "Doc/howto/ipaddress.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/howto/ipaddress.rst",
+    "sha256": "b709a6233364441fd0a651f32e26bb148b303db9706012aa2c2a43aeda6f5b12"
+  },
+  {
+    "domain": "howto",
+    "fold": "train",
+    "path": "Doc/howto/logging.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/howto/logging.rst",
+    "sha256": "7259bee51523be4fb21db259425b9766b8fbc05a4e24b8e9475a604eb5759b00"
+  },
+  {
+    "domain": "howto",
+    "fold": "train",
+    "path": "Doc/howto/regex.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/howto/regex.rst",
+    "sha256": "69fd30034444ac74f456b3e9c14e852b6f127f08c9620bf703915450457c729b"
+  },
+  {
+    "domain": "howto",
+    "fold": "train",
+    "path": "Doc/howto/sockets.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/howto/sockets.rst",
+    "sha256": "e9f69766062b95b2f0d842e9a8f46d7c18bb867de6c422576e3e21d6cce8b4a9"
+  },
+  {
+    "domain": "howto",
+    "fold": "train",
+    "path": "Doc/howto/annotations.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/howto/annotations.rst",
+    "sha256": "91e743fbeb3f978015c2bf67af5118a141b86eb8f0f9eacf363f40d376fb9f47"
+  },
+  {
+    "domain": "howto",
+    "fold": "train",
+    "path": "Doc/howto/enum.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/howto/enum.rst",
+    "sha256": "fcc202c95986f999d9c4be8d92c2d401482b030631f2229756524f8f29583f17"
+  },
+  {
+    "domain": "howto",
+    "fold": "train",
+    "path": "Doc/howto/mro.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/howto/mro.rst",
+    "sha256": "19db9dd23633e0ec4626e87ad1d9d8566d93a1572be7ba9ccebed3d569948f47"
+  },
+  {
+    "domain": "howto",
+    "fold": "train",
+    "path": "Doc/howto/timerfd.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/howto/timerfd.rst",
+    "sha256": "ee5c776f84b793e90c33de3e7774ec5a20e52b9ccd4ee2adcdd8b74f1cfc3ade"
+  },
+  {
+    "domain": "howto",
+    "fold": "train",
+    "path": "Doc/howto/instrumentation.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/howto/instrumentation.rst",
+    "sha256": "3e6c91a9bff1b53ec380208c8c51894849fcd3cbb6eacebce54c280c3f892ac0"
+  },
+  {
+    "domain": "howto",
+    "fold": "eval",
+    "path": "Doc/howto/logging-cookbook.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/howto/logging-cookbook.rst",
+    "sha256": "958090f2c9a9ce8c9fc3a4937024f00e4abf61b7a5df10f8bed9f95f47f5aa65"
+  },
+  {
+    "domain": "howto",
+    "fold": "eval",
+    "path": "Doc/howto/isolating-extensions.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/howto/isolating-extensions.rst",
+    "sha256": "0367b682e79b7ce898591855687fb35b691ceca13574d6dc2c9867d3e34fb097"
+  },
+  {
+    "domain": "howto",
+    "fold": "eval",
+    "path": "Doc/howto/free-threading-python.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/howto/free-threading-python.rst",
+    "sha256": "e434670a7f36d8c3f28a8b69551bdded96f330bd66c6d43f90ecfb2887c26f8a"
+  },
+  {
+    "domain": "howto",
+    "fold": "eval",
+    "path": "Doc/howto/perf_profiling.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/howto/perf_profiling.rst",
+    "sha256": "9c927c018a73daf08c92e5c462273f0a50cee367446978ad69a4d763a87ad5cd"
+  }
+]

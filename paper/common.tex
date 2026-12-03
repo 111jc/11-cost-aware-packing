@@ -1,0 +1,75 @@
+\usepackage{fontspec}
+\setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,
+  BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+\usepackage{amsmath,amssymb,booktabs,graphicx,cite}
+\usepackage[hidelinks]{hyperref}
+\usepackage{balance}
+\ifdefined\zhpaper
+  \newcommand{\T}[2]{#2}
+  \newcommand{\figlang}{zh}
+  \renewcommand{\abstractname}{摘要}
+  \renewcommand{\IEEEkeywordsname}{关键词}
+  \renewcommand{\figurename}{图}
+  \renewcommand{\tablename}{表}
+  \renewcommand{\refname}{参考文献}
+\else
+  \newcommand{\T}[2]{#1}
+  \newcommand{\figlang}{en}
+\fi
+\input{generated/numbers}
+\input{generated/native}
+\input{generated/regimes}
+\input{generated/replay}
+\newcommand{\costeq}{%
+\begin{equation}
+ \widehat c(B)=\alpha\sum_{i\in B}\ell_i+
+ \beta\sum_{i\in B}\ell_i^2+\gamma |B| .
+ \label{eq:cost}
+\end{equation}}
+\newcommand{\losseq}{%
+\begin{equation}
+ \begin{aligned}
+ N_t&=\sum_{i\in W_t}(\ell_i-1),\\
+ L_t&=-\frac{1}{N_t}\sum_{i\in W_t}\sum_{j=1}^{\ell_i-1}
+ \log p_\theta(x_{i,j+1}\mid x_{i,1:j}) .
+ \end{aligned}
+ \label{eq:loss}
+\end{equation}}
+\newcommand{\hourseq}{%
+\begin{equation}
+ H_m=\frac{S+C_m+\sum_{t=1}^{t^\star}(U_{mt}+E_{mt})}{3600}.
+ \label{eq:hours}
+\end{equation}}
+\newcommand{\tabnative}{%
+\begin{table}[t]\centering
+\caption{\T{One GPU under the tail shift. Cost is in millionths of a GPU-hour. Warm time includes validation up to the threshold. Throughput and padding use all 48 updates.}{长尾骤增下的单卡实测。总卡时以百万分之一卡时计。热态时间含达标前的验证。吞吐和填充率按全部 48 步计算。}}
+\label{tab:native}\small
+\begin{tabular}{@{}lrrrr@{}}\toprule
+\T{Method}{方法} & \T{Cost}{总卡时} & \T{Warm ms}{热态 ms} & \T{k targets/s}{千目标/s} & \T{Pad \%}{填充 \%}\\\midrule
+\nativerows
+\bottomrule\end{tabular}
+\end{table}}
+\newcommand{\tabregimes}{%
+\begin{table}[t]\centering
+\caption{\T{One-GPU cost across length regimes. Costs use the units of Table~\ref{tab:native}. Percent changes and 95\% intervals use paired runs.}{三种长度负载的单卡总成本，单位同表~\ref{tab:native}。百分比变化与 95\% 区间按种子配对计算。}}
+\label{tab:regimes}\small
+\begin{tabular}{@{}lrrrr@{}}\toprule
+\T{Regime}{负载} & \T{NeMo-style}{NeMo 风格} & \T{Dual}{双成本} & $\Delta$\% & 95\% \T{CI}{区间}\\\midrule
+\regimesrows
+\bottomrule\end{tabular}
+\end{table}}
+\newcommand{\tabreplay}{%
+\begin{table}[t]\centering
+\caption{\T{Four logical ranks replayed serially on one GPU under the tail shift. The tail statistic is the p95 of the longest isolated rank span. Projection is mean idealized step time. Throughput uses measured serial update time.}{长尾骤增时四个逻辑 rank 在一张卡上串行回放。尾部指标为各步最长 rank 独立耗时的 p95，投影为理想并发的平均步时。吞吐采用实测串行更新时间。}}
+\label{tab:replay}\small
+\begin{tabular}{@{}lrrrr@{}}\toprule
+\T{Method}{方法} & \T{Bags/step}{每步袋数} & p95 ms & \T{Proj. ms}{投影 ms} & \T{k targets/s}{千目标/s}\\\midrule
+\replayrows
+\bottomrule\end{tabular}
+\end{table}}
+\newcommand{\qualityfigure}{%
+\begin{figure}[t]\centering
+\includegraphics[width=.96\columnwidth]{generated/quality_\figlang.pdf}
+\caption{\T{Tail-shift validation loss for Dual (top). The dashed line marks the frozen threshold. Swapping adjacent optimizer windows changes NLL by the amount shown below (swapped minus original, in thousandths). Shading marks pointwise paired-seed 95\% intervals for the difference and seed intervals for the mean curve.}{上图为双成本法在长尾骤增时的验证损失，虚线为冻结门槛。下图为交换相邻更新窗口产生的损失差，按交换后减原顺序计算，以千分之一 nat 计。阴影为逐检查点的 95\% 区间，上图按种子，下图按种子配对。}}
+\label{fig:curve}
+\end{figure}}

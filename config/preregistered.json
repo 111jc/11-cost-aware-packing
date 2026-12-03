@@ -1,0 +1,22 @@
+{
+  "seeds": [101, 211, 307, 409, 503, 601, 701, 809, 907, 1009],
+  "regimes": ["stationary", "shift", "natural"],
+  "ranks": [1, 4],
+  "primary": "Single physical GPU, native one-rank, shift workload. First scheduled held-out mean target NLL <= 3.10. GPU-hours = (common startup and warmup + method-specific calibration + synchronized update and validation wall seconds up to hit) / 3600.",
+  "quality_nll": 3.10,
+  "min_saving_pct": 5.0,
+  "nll_noninferiority": 0.01,
+  "strong_baseline": "nemo",
+  "literature_comparator": "odc",
+  "selection": "On development data the first pilot checkpoint below 3.10 was step 24. NeMo-style had the shortest accumulated update plus required calibration time over these 24 updates; identical evaluation policy for all. ODC LB-Mini scheduler is the prespecified strong literature comparator.",
+  "decision": "Claim savings only if every paired run hits, the paired t upper bound on the mean percent change in total hours is <= -5% and the upper bound on final NLL difference <= 0.01. Primary paired 95% two-sided t interval across independent seed/workload runs. All other contrasts descriptive without multiplicity correction.",
+  "max_steps": 48,
+  "eval_every": 4,
+  "window": 24,
+  "capacity": 256,
+  "shift_at_step": 9,
+  "quality_evaluation": "72 held-out excerpts from 8 unseen files; same fixed eval set across regimes and all seeds. Assess at every fourth update, without interpolation. Continue to step 48 for common-budget comparisons. Unreached thresholds are right-censored at the last evaluation; do not impute.",
+  "cost_policy": "Charge measured common initialization and warmup once to every standalone run. Add measured fit sweep and fit cost to dual and dynapipe only. Report warm training+eval separately. Dataset fetching, offline workload construction, independent correctness checks and research-only shape validation excluded. Time includes host scheduling, copies, GPU kernels, gradient aggregation, CPU Adam, and all checkpoint evaluations. No state migration or rollback.",
+  "mechanisms": "Across full 48 steps: ratio of total valid targets to total synchronized update seconds, physical padding/physical slots, effective targets per update. p95 is empirical linear quantile across steps of max measured serial rank span, then mean across runs. For R=4 this is a replay proxy with no network or concurrent execution. Separately report warm total over physical serial replay and critical path model.",
+  "order_ablation": "At R=1 in shift, swap the order of each adjacent pair of whole optimizer windows using the dual scheduler; compare NLLs at common even-checkpoint prefixes. Training sample multiset and quotas are unchanged over each pair."
+}

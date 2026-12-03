@@ -1,0 +1,26 @@
+{
+  "time_utc": "2026-12-02T12:13:16.488319+00:00",
+  "os": "Windows-11-10.0.26200-SP0",
+  "python": "3.13.13 (tags/v3.13.13:01104ce, Apr  7 2026, 19:25:48) [MSC v.1944 64 bit (AMD64)]",
+  "versions": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "pyopencl": "2026.1.2",
+    "pytools": "2026.1.1",
+    "platformdirs": "4.14.9",
+    "typing_extensions": "4.16.0"
+  },
+  "platform": "AMD Accelerated Parallel Processing",
+  "chip": "gfx1103",
+  "driver": "3608.0 (PAL,LC)",
+  "opencl": "OpenCL 2.0 AMD-APP (3608.0)",
+  "opencl_c": "OpenCL C 2.0 ",
+  "device_memory": 15283781632,
+  "buffer_bytes": 797448,
+  "gpu_count_used": 1,
+  "startup_s": 0.7655004000116605,
+  "warm_s": 0.0038766000070609152,
+  "D": 16,
+  "V": 65,
+  "params": 2401
+}

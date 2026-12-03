@@ -1,0 +1,7 @@
+{
+  "main_schedules": 20640,
+  "supplementary_schedules": 2880,
+  "rejected_invalid": 5,
+  "theorems": 7,
+  "toolchain": "leanprover/lean4:v4.19.0"
+}

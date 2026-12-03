@@ -1,0 +1,58 @@
+{
+  "en": {
+    "labels": {
+      "eq:cost": "1",
+      "eq:loss": "2",
+      "tab:native": "I",
+      "eq:hours": "3",
+      "tab:regimes": "II",
+      "tab:replay": "III",
+      "fig:curve": "1"
+    },
+    "refs": {
+      "nemo": "1",
+      "dynapipe": "2",
+      "odc": "3",
+      "verl": "4",
+      "hbp": "5",
+      "pythia": "6",
+      "ddp": "7",
+      "python": "8"
+    },
+    "citations": [
+      "nemo,dynapipe",
+      "odc,verl",
+      "hbp",
+      "pythia,ddp",
+      "python"
+    ]
+  },
+  "zh": {
+    "labels": {
+      "eq:cost": "1",
+      "eq:loss": "2",
+      "tab:native": "I",
+      "eq:hours": "3",
+      "tab:regimes": "II",
+      "tab:replay": "III",
+      "fig:curve": "1"
+    },
+    "refs": {
+      "nemo": "1",
+      "dynapipe": "2",
+      "odc": "3",
+      "verl": "4",
+      "hbp": "5",
+      "pythia": "6",
+      "ddp": "7",
+      "python": "8"
+    },
+    "citations": [
+      "nemo,dynapipe",
+      "odc,verl",
+      "hbp",
+      "pythia,ddp",
+      "python"
+    ]
+  }
+}

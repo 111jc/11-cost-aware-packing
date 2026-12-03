@@ -1,0 +1,2 @@
+AMD Accelerated Parallel Processing / gfx1103 / 3608.0 (PAL,LC) / OpenCL C 2.0
+From-source build succeeded. The compiler reported one unused PyOpenCL include-directory argument. Host-specific paths and transient device handles are omitted from this public copy.

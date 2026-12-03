@@ -1,0 +1,40 @@
+$ lake env lean --version
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+
+$ lake build
+✔ [2/7] Built Packing
+✔ [4/7] Built Packing:c.o
+✔ [5/7] Built Main
+✔ [6/7] Built Main:c.o
+✔ [7/7] Built packingcheck
+Build completed successfully.
+
+$ lake env lean Axioms.lean
+'Packing.accepted_in_range' depends on axioms: [propext, Quot.sound]
+'Packing.accepted_exactly_once' depends on axioms: [propext, Quot.sound]
+'Packing.accepted_capacity' depends on axioms: [propext, Quot.sound]
+'Packing.visits_exact_local_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Packing.cross_document_invisible' depends on axioms: [propext, Quot.sound]
+'Packing.future_invisible' depends on axioms: [propext, Quot.sound]
+'Packing.next_target_count' depends on axioms: [propext]
+
+$ lake exe packingcheck .lake\tmp2lbby5wc\input.jsonl
+Accepted 20640 optimizer-window schedules
+
+$ lake exe packingcheck .lake\tmp169yoqgo\input.jsonl
+Accepted 2880 optimizer-window schedules
+
+$ lake exe packingcheck .lake\tmpmnx3jqex\input.jsonl
+uncaught exception: Rejected schedule on line 1
+
+$ lake exe packingcheck .lake\tmpkp8sohi3\input.jsonl
+uncaught exception: Rejected schedule on line 1
+
+$ lake exe packingcheck .lake\tmp181wuegm\input.jsonl
+uncaught exception: Rejected schedule on line 1
+
+$ lake exe packingcheck .lake\tmpvfjz7php\input.jsonl
+uncaught exception: Rejected schedule on line 1
+
+$ lake exe packingcheck .lake\tmpuufar4lb\input.jsonl
+uncaught exception: Rejected schedule on line 1

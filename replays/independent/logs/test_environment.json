@@ -1,0 +1,9 @@
+{
+  "time_utc": "2026-12-02T12:13:19.261745+00:00",
+  "config_sha256": "d4a08aa7892ee23a027284a3178df5619424aeacf60e6844f3f8b669d9d22310",
+  "device": "gfx1103",
+  "driver": "3608.0 (PAL,LC)",
+  "startup_s": 0.41361180000239983,
+  "eval_hash": "4027ba8e52a347926bbd965e6c5afda02e62b4e12c3ab5bde574501c7cb52ce3",
+  "eval_targets": 5531
+}

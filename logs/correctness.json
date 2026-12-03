@@ -1,0 +1,20 @@
+{
+  "plan_cases": 7161,
+  "max_reference_logit_error": 9.694258440440251e-08,
+  "max_packed_sum_gradient_error": 1.1920928955078125e-07,
+  "max_isolated_gradient_error": 0.0,
+  "max_directional_error": 2.9516933171963577e-08,
+  "equal_tokens_witness": [
+    [
+      8,
+      2,
+      2
+    ],
+    [
+      4,
+      4,
+      4
+    ]
+  ],
+  "checks": "positions, final labels, pads, causal and cross-segment perturbations, token denominator, all parameters"
+}

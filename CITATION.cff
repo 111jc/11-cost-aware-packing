@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Cite this version for the software, evidence and proofs. Cite the accompanying research report for the scientific analysis."
+type: software
+title: "The Cost of Sequence Packing at Matched Language-Model Quality — Research Software and Reproduction Package"
+version: "v1.0.0"
+date-released: 2026-12-03
+authors:
+  - family-names: Liang
+    given-names: Jiacong
+license: MIT
+repository-code: "https://github.com/111jc/11-cost-aware-packing"
+keywords:
+  - sequence packing
+  - time to quality
+  - causal language model
+  - OpenCL
+  - Lean 4
+preferred-citation:
+  type: report
+  title: "The Cost of Sequence Packing at Matched Language-Model Quality"
+  authors:
+    - family-names: Liang
+      given-names: Jiacong
+  year: 2026
+  version: "v1.0.0"
+  license: CC-BY-4.0
+  notes: "Bilingual research report by Jiacong Liang (梁家聪). Chinese title: 相同语言模型质量门槛下的序列打包成本. This is an author-issued report."

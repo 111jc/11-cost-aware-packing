@@ -1,0 +1,6 @@
+{
+  "schedules": 2880,
+  "source_sha256": "91a2eb10cde1a48c1b2b1027b53b478e6c1452633046352717c9936dfaba04df",
+  "certificates_sha256": "8e1e7356241626adb678689d2042552215ad8831317ba8d33df310c2a1a73d0d",
+  "status": "Supplementary, post-registration block; dual rerun interleaved with official MFFD and Balanced Greedy Knapsack."
+}

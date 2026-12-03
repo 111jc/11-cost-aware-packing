@@ -1,0 +1,7 @@
+'Packing.accepted_in_range' depends on axioms: [propext, Quot.sound]
+'Packing.accepted_exactly_once' depends on axioms: [propext, Quot.sound]
+'Packing.accepted_capacity' depends on axioms: [propext, Quot.sound]
+'Packing.visits_exact_local_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Packing.cross_document_invisible' depends on axioms: [propext, Quot.sound]
+'Packing.future_invisible' depends on axioms: [propext, Quot.sound]
+'Packing.next_target_count' depends on axioms: [propext]

@@ -1,0 +1,17 @@
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.69.1
+kiwisolver==1.5.1
+matplotlib==3.10.8
+numpy==2.5.5
+packaging==26.4
+pillow==13.0.0
+platformdirs==4.14.9
+pyopencl==2026.1.2
+pyparsing==3.3.3
+python-dateutil==4.0.0
+pytools==2026.1.1
+scipy==1.18.1
+siphash24==1.9
+typing-extensions==4.16.0
+tzdata==2026.6

@@ -1,0 +1,10 @@
+{
+  "schedules": 20640,
+  "source_files": 36,
+  "training_files": 16,
+  "independent_eval_files": 8,
+  "verified_eval_targets": 5531,
+  "freeze_precedes_test": true,
+  "valid_plans_per_seed_regime": true,
+  "certificates_sha256": "b20d88efb97df00a7dc54fc9a1cd3fed8e09f78f5cb5605ecec879611bac4992"
+}

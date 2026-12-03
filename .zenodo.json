@@ -1,0 +1,9 @@
+{
+  "title": "The Cost of Sequence Packing at Matched Language-Model Quality — Research Software and Reproduction Package",
+  "upload_type": "software",
+  "version": "v1.0.0",
+  "creators": [{"name": "Liang, Jiacong"}],
+  "license": "mit",
+  "description": "<p>Versioned research software and reproducibility archive by Jiacong Liang (梁家聪), with the English and Chinese versions of one author-issued research report. Includes a segmented OpenCL causal language model, packing baselines, source-level and text-level data audits, paired time-to-quality measurements on one Radeon 780M, logical four-rank serial replays, and Lean 4 certificates. The pre-test comparison charges one calibration per standalone job. The paired cost increase was 9.44% under the measured tail shift. Concurrent multi-GPU training remains open.</p><p>Original software, Lean sources and the project-generated checkpoint are distributed under MIT. The two manuscripts and original publication figures and tables use CC BY 4.0. Included CPython documents and NVIDIA code retain their upstream terms. See LICENSE-SCOPE.md. The DOI identifies this software and evidence package.</p>",
+  "keywords": ["sequence packing", "time to quality", "language model training", "OpenCL", "Lean 4"]
+}

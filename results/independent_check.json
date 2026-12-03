@@ -1,0 +1,58 @@
+{
+  "command": "python run.py reproduce --out replays/independent",
+  "fresh_primary_pct": 9.267952091824908,
+  "fresh_primary_pct_95": [
+    9.002331489539174,
+    9.533572694110642
+  ],
+  "warm_delta_ms": 0.9118299742112868,
+  "warm_delta_ms_95": [
+    -0.8384787391084365,
+    2.66213868753101
+  ],
+  "main_trajectories": 430,
+  "threshold_hits": 430,
+  "checkpoint_sha256": "9c912cab5bc2b6d0de81b0b32b227bc7aea0c053b2ef582fa1bbfdb0c6b6d2e6",
+  "identical_checkpoint_bytes": true,
+  "frozen_design_sha256": "d4a08aa7892ee23a027284a3178df5619424aeacf60e6844f3f8b669d9d22310",
+  "independent_raw_sha256": {
+    "natural-1009.jsonl": "8ea72290027c2c81dae771f7a662889d9397e46dd5aef79681d3f28daa3a7380",
+    "natural-101.jsonl": "c83b5a3d36e3b7051c6abf3a1c6072d36cc68f4108981dd1239b2c61868bb3ad",
+    "natural-211.jsonl": "7c985a57771c10908c03ad647c9241d06b0b29e51e671c912cba07d2817c06ae",
+    "natural-307.jsonl": "46f807d1c949db5716f643ce7b5ed3f0c8ad004a573609b4e368659f4af7f7ac",
+    "natural-409.jsonl": "71aa1ccbab88060f47e03761fc22ec3692737de72f32b1ad732a8ad6297d3d93",
+    "natural-503.jsonl": "6281642505df5f7dd2d183ff90e27e7fd3162fa25a38b9f6522f7ebfec2f973e",
+    "natural-601.jsonl": "58f561463d488f0bd13d52ecdbfc50974792c3929087c07e70b811114d86fda6",
+    "natural-701.jsonl": "7cc4439554d8174e05524ae2cd8c3a137a6d1837065ad31f0f1796625eb87425",
+    "natural-809.jsonl": "ac5667bc64d49441d3406e5ecc338553eb193a7b8f18806f636c1a6139c983b5",
+    "natural-907.jsonl": "0d85f5a9ee75cc950b874ceea264257b6faee46e1f762a00dc12f6da2c038644",
+    "shift-1009.jsonl": "c09b641f8e0c48addd6d9a1b3536e4ba930bf93c70d94db0ae0d944ccbf00aaf",
+    "shift-101.jsonl": "bd1b6a2aebcd9da84066c84aa67d6fc7f37d1b1f4cdc5c0a7bc7bc3f23ef7993",
+    "shift-211.jsonl": "e4fd0dc70c41bf905ed3d394a4b3284bcdecdbc0d5ff51972bb4798270fd39d2",
+    "shift-307.jsonl": "c8b846bf20a835069f0e05fb88dc631f5d18749a74068c199eb0521ddeb4138b",
+    "shift-409.jsonl": "70a1f3d0f719366067945941778380dfd6ab84e2107ad9281d8426bc4f2944f8",
+    "shift-503.jsonl": "ea6e3f03bd4d431fbdecf9399a9809728ed66e223b9c3f7a25f317bd0a444183",
+    "shift-601.jsonl": "ff0d199f9a0334f005152bb1df6735ecfea531af83fb2a18dd31b6657bc3b220",
+    "shift-701.jsonl": "730472f709f7861cd3659bd152771cf56cd3a7a1b503d0736695246eca5714ff",
+    "shift-809.jsonl": "e4f2f8ddc92d16a45bed77633d5136519ed28b65cfd5545b6720eab3637be9e0",
+    "shift-907.jsonl": "30dee315d3af6cded0615765e221951b341ccb750be9e1cfe8c1795e89ea8759",
+    "stationary-1009.jsonl": "21d61b49f4767f2802c725adf0de786e814a33ee886ab03cb2269ace87eb2663",
+    "stationary-101.jsonl": "ee11d4e05cfbd811a03f1d5af6c60af4b076e258d017b728d7c6679c09ffee31",
+    "stationary-211.jsonl": "2a3e7ee8f812470d96b7a6d014611c0cd283bd51ed0354f5b5eabd378825e99d",
+    "stationary-307.jsonl": "a31be1c5ce9a7091aae52d0ccae7e008e2f0ffd3b836dc637fa09b8ab3eb8624",
+    "stationary-409.jsonl": "15e87ed36736b53f0cd652ddd9954d63156d6fdc2e982028b7f5e9532eadfa89",
+    "stationary-503.jsonl": "873fcca2b6d028c8ccf51e894e59f89a93a6dee217dc862ce9a2be2a450a485b",
+    "stationary-601.jsonl": "1a24183c54c266eaf86cd73a9f5fff0312b67474d95fbe50bbcb9d7c41b8d30d",
+    "stationary-701.jsonl": "23eb6ccf12fe471572305d2ac80173d1d2930e6fe3c686c76d22d9d4b5ea9f82",
+    "stationary-809.jsonl": "ac1871d7dacda703fa7121fe3edbd94cf646d767eca7d5868720632bb59460b8",
+    "stationary-907.jsonl": "1d455604ffb91bde00f3f67476d67c4079068eff8eb57833d710cc69350067a8"
+  },
+  "independent_reference_raw_sha256": "6fe9f31eda2d32b3d84256069e05cccc023495b6eafcf71a7d10fb2ab74ad664",
+  "independent_certificates": {
+    "main_schedules": 20640,
+    "supplementary_schedules": 2880,
+    "rejected_invalid": 5,
+    "theorems": 7,
+    "toolchain": "leanprover/lean4:v4.19.0"
+  }
+}

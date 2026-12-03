@@ -1,0 +1,109 @@
+{
+  "overlaps": {
+    "main_source_full_substrings": [
+      28,
+      34,
+      41,
+      58
+    ],
+    "pilot_source_full_substrings": [
+      63
+    ],
+    "exact_sampled": [
+      34,
+      41
+    ],
+    "contained_sampled": [
+      28,
+      34,
+      41
+    ],
+    "eval_unique": 72,
+    "n_eval": 72,
+    "train_draws_unique": 24717,
+    "clean_n_eval": 68,
+    "targets": 5531,
+    "clean_targets": 5253,
+    "both_folds_clean_n_eval": 67,
+    "both_folds_clean_targets": 5243
+  },
+  "max_reference_nll_difference": 1.6739636432561156e-07,
+  "hits": [
+    [
+      101,
+      24,
+      24,
+      24
+    ],
+    [
+      211,
+      28,
+      28,
+      28
+    ],
+    [
+      307,
+      24,
+      24,
+      24
+    ],
+    [
+      409,
+      28,
+      28,
+      28
+    ],
+    [
+      503,
+      28,
+      28,
+      28
+    ],
+    [
+      601,
+      28,
+      28,
+      28
+    ],
+    [
+      701,
+      24,
+      24,
+      24
+    ],
+    [
+      809,
+      28,
+      28,
+      28
+    ],
+    [
+      907,
+      24,
+      24,
+      24
+    ],
+    [
+      1009,
+      28,
+      28,
+      28
+    ]
+  ],
+  "primary_pct_ci": [
+    9.442091980102283,
+    8.139764675451197,
+    10.74441928475337
+  ],
+  "filtered_checkpoint_pct_ci": [
+    9.442091980102283,
+    8.139764675451197,
+    10.74441928475337
+  ],
+  "both_filtered_checkpoint_pct_ci": [
+    9.442091980102283,
+    8.139764675451197,
+    10.74441928475337
+  ],
+  "timing_basis": "Frozen 72-example evaluation accounting through each alternative hit. The reduced evaluators have no separate GPU timings."
+}

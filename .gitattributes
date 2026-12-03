@@ -1,0 +1,5 @@
+# The freeze and release manifest hash on-disk bytes, including newlines.
+* -text
+*.pdf binary
+*.npy binary
+*.zip binary

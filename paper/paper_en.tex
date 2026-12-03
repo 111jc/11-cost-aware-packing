@@ -1,0 +1,80 @@
+\documentclass[conference]{IEEEtran}
+\input{common}
+\begin{document}
+\title{The Cost of Sequence Packing at Matched Language-Model Quality}
+\author{\IEEEauthorblockN{Jiacong Liang}\IEEEauthorblockA{Research report, v1.0.0}}
+\hypersetup{pdfauthor={Jiacong Liang},pdftitle={The Cost of Sequence Packing at Matched Language-Model Quality}}
+\maketitle
+\begin{abstract}
+We measure the cost of locally calibrating sequence packing for a fixed validation-loss target. A causal character model trained on file-disjoint Python manuals with segmented OpenCL on one Radeon 780M. Under a controlled increase in long examples, all ten pairs crossed 3.10 nats per target at the same checkpoint within each pair. Including calibration, Dual used \resDualHours{} millionths of a GPU-hour and a density-based baseline used \resBaseHours. The paired increase was \resPrimaryPct\% (95\% interval \resPrimaryPctCI\%). The warm difference was \resWarmDelta{} ms (interval \resWarmDeltaCI{} ms). Four-way serial replay predicted a small peak-work reduction against token-only placement, with an inconclusive measured rank-tail difference. Concurrent multi-GPU performance remains open.
+\end{abstract}
+\begin{IEEEkeywords}
+sequence packing, time to quality, variable-length attention, data parallelism
+\end{IEEEkeywords}
+
+\section{Introduction}
+Lengths $(8,2,2)$ and $(4,4,4)$ each total twelve tokens, with squared sums of 72 and 48. We measure whether balancing this work repays calibration by a shared validation threshold. Policies vary rank and pack assignments within paired optimizer windows with the same samples, domain quotas, targets and initialization. One GPU measures cost. Four-way serial replay examines placement.
+
+\section{Related Work}
+NeMo RL offers density-oriented packing and dynamic batching. DynaPipe profiles and jointly optimizes microbatches and pipeline execution \cite{nemo,dynapipe}. ODC's LB-Mini partitions minibatches by work with Karmarkar--Karp differencing before memory-constrained local packing. veRL supplies a linear-plus-quadratic work proxy \cite{odc,verl}. Hierarchical Balance Packing combines attention-aware batching with sequence parallelism that varies by length group \cite{hbp}. Our contribution is a controlled length-shift benchmark with explicit calibration accounting. Pythia motivates tracking the learning curve, and PyTorch DDP documents gradient synchronization outside the serial replay \cite{pythia,ddp}.
+
+\section{Method}
+For a pack $B$ with segment lengths $\ell_i$, we fit the synchronized forward/backward time in seconds.
+\costeq
+The terms represent token-wise, attention and per-segment work. Lengths 16, 32, 48, 72 and 112 with one, two or four equal segments yield 13 shapes within the 256-slot cap. Nine randomized timings per shape include transfers and gradient readback. Nonnegative least squares fits the shape medians. Five other shapes assess prediction error outside the charged sweep.
+
+Dual assigns samples in descending fitted-cost order to the least-loaded rank, breaking ties by rank index, then first-fits locally. Token-only uses $\ell_i$. Positive fitted coefficients give both methods identical packs on one rank. Each query visits its document's causal prefix. Positions restart at zero, and final and padded labels are masked. Local packs contribute to a single optimizer window $W_t$ with objective
+\losseq
+Dividing summed gradients once by $N_t$ gives each supervised character the same weight across ranks and packs.
+
+\section{Experimental Setup}
+\subsection{Data, workloads and model}
+We split 36 CPython 3.13.0 documents by source file. Each of the two genres (library, HOWTO) supplies 4/2 pilot training/evaluation and 8/4 main training/evaluation files \cite{python}. Lowercasing and whitespace normalization yield 65 character symbols. Each window draws 12 real excerpts per genre with replacement. Stationary workloads draw eight short (12--28 characters), three medium (32--60) and one long (85--128) per genre. From update 9 the shifted counts are three, three and six. The natural workload samples a paragraph and one of its consecutive blocks of at most 128 characters, keeping tails of at least two. Genre quotas hold throughout. Evaluation fixes 72 natural excerpts with 5,531 targets.
+
+The width-16, single-head model has 2,401 trainable parameters. Tied queries, keys and values use embeddings plus fixed sinusoidal positions. Causal softmax attention feeds a residual sum, dense tanh layer and affine character head. OpenCL computes gradients in FP32. The host accumulates in FP64 and applies Adam (learning rate 0.014, decays 0.9/0.999, no dropout). Hardware is one Ryzen 7 8845HS with a Radeon 780M, running Windows 11, native AMD OpenCL 2.0 driver 3608.0, Python 3.13.13 and PyOpenCL 2026.1.2. Device buffers occupy 797,448 bytes. Attention traverses each segment using fixed scratch space.
+
+\subsection{Baselines and decision rule}
+Bucket pads length-sorted groups to their longest member. FFD first-fits descending lengths and assigns bags round-robin. NeMo-style uses best-fit decreasing (BFD) then assigns larger token bins to the lightest rank. DynaPipe-lite assigns FFD bins by profiled work, omitting pipeline search. ODC scheduling uses veRL's $24576\ell+\ell^2$ proxy and repeats local differencing until all bags fit. We evaluate its scheduling component. All policies share the window and capacity. A supplementary paired block interleaves Dual with NVIDIA's original MFFD and Balanced Greedy Knapsack on the same data.
+
+Development training crossed 3.10 nats at update 24. NeMo-style minimized update-plus-calibration time to that checkpoint. We froze this comparator, the one-rank tail shift, a 5\% saving, a 0.01-nat final-loss margin and ten paired model/data seeds. We evaluate every four updates. The first qualifying checkpoint defines $t^\star$ without interpolation. All runs continue to update 48 for equal-budget comparisons. Unreached thresholds are right-censored.
+
+For one occupied GPU, $S$ denotes startup, $C_m$ calibration, $U_{mt}$ timed updates and $E_{mt}$ scheduled evaluations.
+\hourseq
+Common initialization took \resSetup{} ms and warmup \resWarmup{} ms. Dual and DynaPipe-lite each pay the measured \resFitTime{} ms calibration once per job. Warm time includes updates and evaluations, from planning and packing through transfers, completed kernels, host reduction and optimization. Input acquisition and offline stream construction are excluded. We randomize workload/seed jobs and interleave methods within each update. Two-sided paired Student intervals use ten independent runs. All pairs must cross, with upper bounds of $-5\%$ for relative cost and 0.01 for final-loss difference. Secondary intervals are descriptive.
+
+\section{Results and Discussion}
+\tabnative\tabregimes
+\subsection{Time to the same quality}
+All \resTrajectories{} main trajectories reached the target. In the primary condition the window-preserving methods crossed at update 24 or 28, averaging \resMeanHit. Dual exceeded NeMo-style by \resPrimaryDelta{} millionths of a GPU-hour (95\% interval \resPrimaryDeltaCI). The mean of the seed-level relative increases was \resPrimaryPct\%. Table~\ref{tab:native} gives the costs. Dual used \resFastPct\% more (\resFastCI\%) than Token-only, the fastest comparator at \resFastHours{} millionths of a GPU-hour, and \resOdcPct\% more (\resOdcCI\%) than the ODC scheduler. The primary comparison missed the frozen saving criterion. Table~\ref{tab:regimes} covers the other workloads.
+
+With a reusable fit, the warm difference against NeMo-style was \resWarmDelta{} ms (interval \resWarmDeltaCI{} ms). A native one-rank implementation can skip fitting because placement has no choice. Packing eliminated the bucket baseline's padding and increased throughput, but the one-off fit outweighed this gain by the selected threshold.
+
+In the supplementary native-GPU block, Dual, NVIDIA's MFFD and Balanced Greedy used \resSuppDualHours, \resMffdHours{} and \resBgkHours{} millionths of a GPU-hour. Only Dual paid for calibration. Paired increases were \resMffdPct\% (\resMffdCI\%) and \resBgkPct\% (\resBgkCI\%). Two full reruns yielded primary increases of \resRepPct\% (\resRepCI\%) and \resAuditPct\% (\resAuditCI\%).
+
+\subsection{What the cost model predicts}
+\tabreplay
+The initial fit gave \resAlphaVal, \resBetaVal{} and \resGammaVal{} microseconds per token, squared token and segment. On five held-out shapes, the median absolute percentage error was \resFitMedian\% (maximum \resFitWorst\%). The final audit rerun fitted a zero quadratic coefficient. Pack shape and launch costs can affect timings beyond these features.
+
+Under the shift, Dual changed the four-rank partition relative to Token-only in \resPartitionDiff\% of windows, after ignoring rank labels. Mean predicted peak cost changed by \resPredictedChange\%. The measured difference in the p95 of the longest serially timed rank was \resRankDelta{} ms, with interval \resRankCI{} ms. Table~\ref{tab:replay} also reports an idealized projection that replaces the sum of rank spans in a measured step by their maximum and retains the remaining host work. More local packs create additional launches. A lower fitted peak alone does not establish a shorter concurrent training step.
+
+\subsection{Learning trajectories and correctness}
+\qualityfigure
+Each shifted window averaged \resTargetsShift{} supervised characters. Window-preserving methods, including four-rank replay, deviated from native Dual by at most $\resNllGap\times10^{-8}$ in checkpoint NLL. Final mean NLL was \resValNll. The upper paired final-loss bound versus NeMo-style was $\resFinalUpper\times10^{-9}$ nat. Swapping adjacent windows kept the same sample multiset at evaluation prefixes and changed the learning path (Fig.~\ref{fig:curve}). The final paired difference was \resOrderGap{} nat (\resOrderCI), with a maximum absolute checkpoint gap of \resOrderMax{} nat.
+
+Document-disjoint splits still shared text. Four full validation excerpts occurred in main training sources and one additional excerpt in pilot training sources. Separate FP64 training reproduced the 120 primary checkpoints within $1.7\times10^{-7}$ nat. Removing all five excerpts preserved every seed's first qualifying checkpoint on the remaining 67 excerpts (5,243 targets). The reported GPU cost uses the original evaluation timings.
+
+Packed logits agreed with separate-document FP64 outputs within $\resLogitErr\times10^{-8}$, and summed parameter gradients with separate GPU gradients within $\resGradErr\times10^{-7}$. Tests isolate per-document gradients, perturb future and neighboring tokens, verify labels and normalization, and enumerate \resTinyCases{} scheduler cases. Replaying seed 101 reproduced all 12 checkpoints. Independent FP64 evaluation of the saved weights agreed within $7\times10^{-8}$ nat. Lean 4.19.0 proves exactly-once membership, absence of foreign IDs and feasible nonempty bags for accepted certificates. Given disjoint contiguous segments, loop bounds exclude foreign and future positions. The checker accepted \resTotalWindows{} main and 2,880 supplementary layouts and rejected five malformed witnesses. Floating-point execution and convergence are tested empirically.
+
+\section{Limitations}
+One integrated GPU, short character sequences, a small model and a fixed evaluator limit transfer to full language models. Training samples can repeat. Natural blocks also cap length at 128. Job-level intervals condition on one fit, startup measurement and corpus per run. Checkpoint spacing and system noise limit timing resolution. Four-rank replay models local work. Concurrent kernels, collectives and optimizer sharding remain unmeasured. The DynaPipe and ODC adaptations cover the stated scheduler components.
+
+A proposed 33 GPU-hour follow-up uses four A100 80-GB GPUs, BF16 segmented attention, a 125M-parameter causal model and 2K/8K contexts. The budget allows 20 minutes in each of 24 cells and one GPU-hour for calibration. At the timeout, runs are censored.
+
+\section{Conclusion}
+On the measured short job, calibration raised time-to-quality cost. Removing its charge left the warm comparison inconclusive. Four-way placement reduced a fitted imbalance metric, while the observed rank-tail interval covered zero. Whether this policy saves GPU-hours in synchronous multi-GPU training remains an empirical question.
+\section*{Contributions and release}
+Jiacong Liang set the research question, comparison criteria and release scope. OpenAI Codex assisted with implementation, experiments, proofs, drafting, translation and verification. The bilingual research report is distributed under CC BY 4.0 with its versioned software and evidence.
+\balance
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+\end{document}

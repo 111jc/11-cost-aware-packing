@@ -1,0 +1,48 @@
+pilot [(4, 3.9519056836332687), (8, 3.5954542218668326), (12, 3.2888590913452966), (16, 3.2051140046507887), (20, 3.148593021336857), (24, 3.0624787059778114), (28, 2.9973841020016043), (32, 2.9504048926212407), (36, 2.918265887443861)]
+completed shift-907
+completed stationary-211
+completed shift-307
+completed stationary-601
+completed natural-809
+completed shift-809
+completed natural-409
+completed shift-601
+completed stationary-809
+completed stationary-307
+completed stationary-503
+completed natural-211
+completed stationary-1009
+completed natural-1009
+completed shift-503
+completed natural-907
+completed shift-101
+completed natural-307
+completed stationary-101
+completed shift-701
+completed stationary-409
+completed natural-503
+completed shift-1009
+completed stationary-701
+completed natural-701
+completed natural-601
+completed shift-211
+completed stationary-907
+completed shift-409
+completed natural-101
+reference 101
+reference 211
+reference 307
+reference 409
+reference 503
+reference 601
+reference 701
+reference 809
+reference 907
+reference 1009
+Independent FP64 evaluation: 2.853613189822965 over 5531 targets
+Reduced 430 trajectories and 20640 measured windows
+Audited all 20640 plans and source/target identities
+Independent FP64 evaluation: 2.853613189822965 over 5531 targets
+Lean verified [20640, 2880] schedules and rejected 5 invalid certificates
+Compiled both IEEEtran papers with matching numbering and references
+reproduce complete: audit clean checkout (output under tmp/publication-review/fresh)
